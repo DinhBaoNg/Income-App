@@ -10,7 +10,7 @@ struct TransactionView: View {
                 Spacer()
             }
             .padding(.vertical,5)
-            .background(Color.lightGrayShade.opacity(0.5))
+            .background(Color.gray.opacity(0.5))
             .clipShape(RoundedRectangle(cornerRadius: 5))
             HStack{
                 Image(systemName: transaction.type  == .income ? "arrow.up.forward" : "arrow.down.forward")
@@ -21,7 +21,7 @@ struct TransactionView: View {
                         Text(transaction.title)
                             .font(.system(size: 15, weight: .bold))
                         Spacer()
-                        Text(String(transaction.displayAmount))
+                        Text(transaction.displayAmount)
                             .font(.system(size: 15, weight: .bold))
                     }
                     Text("Completed")

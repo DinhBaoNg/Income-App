@@ -22,7 +22,7 @@ struct AddTransactionView: View {
                 .multilineTextAlignment(.center)
                 .keyboardType(.numberPad)
             Rectangle()
-                .fill(Color(uiColor: UIColor.lightGray))
+                .fill(Color.gray)
                 .frame(height: 0.5)
                 .padding(.horizontal,30)
             Picker("Choose Type", selection: $SelectedTransactionType){
@@ -63,7 +63,7 @@ struct AddTransactionView: View {
                     .foregroundStyle(Color.white)
                     .frame(height: 40)
                     .frame(maxWidth: .infinity)
-                    .background(Color.primaryLightGreen)
+                    .background(Color.green)
                     .clipShape(RoundedRectangle(cornerRadius: 6))
             })
             .padding(.top)
